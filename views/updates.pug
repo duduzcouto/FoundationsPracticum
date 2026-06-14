@@ -1,0 +1,42 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1 Add a New Video Game
+
+    a(href='/') Return to the homepage
+
+    div.form-container
+      form(action='/update-cobj', method='POST')
+        div.form-group
+          label(for='name') Name
+          input(
+            type='text'
+            id='name'
+            name='name'
+            placeholder='e.g. The Legend of Zelda'
+            required
+          )
+        div.form-group
+          label(for='publisher') Publisher
+          input(
+            type='text'
+            id='publisher'
+            name='publisher'
+            placeholder='e.g. Nintendo'
+            required
+          )
+        div.form-group
+          label(for='price') Price
+          input(
+            type='number'
+            id='price'
+            name='price'
+            placeholder='e.g. 60'
+            required
+          )
+        button(type='submit') Add Game
